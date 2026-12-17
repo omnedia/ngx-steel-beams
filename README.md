@@ -95,7 +95,7 @@ Use it in your template:
 * Animation automatically pauses when component is not visible (in view).
 * Fully SSR-safe: DOM access is always guarded.
 * All inputs can be changed at runtime and update immediately.
-* Built for Angular 20 Standalone with signals, zero zone usage.
+* Built for Angular 22 Standalone with signals, zero zone usage.
 * Dispose and cleans up all WebGL/DOM resources on destroy.
 
 ## Contributing
